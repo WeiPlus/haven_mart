@@ -1,3 +1,7 @@
 {
-  "item_group.haven_mart.haven_mart_tab": "Haven \u0026 Mart"
+  "block.haven_mart.cash_register": "Cash Register",
+  "item_group.haven_mart.haven_mart_tab": "Haven \u0026 Mart",
+  "subtitles.cash": "Cash Register rings",
+  "item.haven_mart.coin": "Coin",
+  "message.haven_mart.pay": "§aPayment completed"
 }

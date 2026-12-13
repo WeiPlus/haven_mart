@@ -9,15 +9,102 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "CashRegister",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cash_register",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/haven_mart/blockstates/cash_register.json",
+          "src/main/resources/assets/haven_mart/models/block/cash_register.json",
+          "src/main/resources/data/haven_mart/loot_tables/blocks/cash_register.json",
+          "src/main/java/com/havenmart/block/CashRegisterBlock.java",
+          "src/main/resources/assets/haven_mart/models/item/cash_register.json"
+        ]
+      }
+    },
+    {
+      "name": "Coin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coin",
+      "metadata": {
+        "files": [
+          "src/main/java/com/havenmart/item/CoinItem.java",
+          "src/main/resources/assets/haven_mart/models/item/coin.json"
+        ]
+      }
+    },
+    {
+      "name": "CashRegisterLogic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cash_register_logic",
+      "metadata": {
+        "files": [
+          "src/main/java/com/havenmart/procedures/CashRegisterLogicProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [],
-  "sound_elements": [],
-  "tag_elements": {},
+  "sound_elements": [
+    {
+      "name": "cash",
+      "files": [
+        "cash"
+      ],
+      "category": "block",
+      "subtitle": "Cash Register rings"
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:CashRegister"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~CUSTOM:CashRegister"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item_group.haven_mart.haven_mart_tab": "Haven \u0026 Mart"
+      "block.haven_mart.cash_register": "Cash Register",
+      "item_group.haven_mart.haven_mart_tab": "Haven \u0026 Mart",
+      "subtitles.cash": "Cash Register rings",
+      "item.haven_mart.coin": "Coin",
+      "message.haven_mart.pay": "§aPayment completed"
     }
   },
   "foldersRoot": {
@@ -33,6 +120,7 @@
     "websiteURL": "https://github.com/WeiPlus/haven_mart",
     "license": "MIT License",
     "serverSideOnly": false,
+    "modPicture": "mod_logo",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],

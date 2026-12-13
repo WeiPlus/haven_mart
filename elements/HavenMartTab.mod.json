@@ -4,7 +4,7 @@
   "definition": {
     "name": "Haven & Mart",
     "icon": {
-      "value": "Blocks.STONE#0"
+      "value": "CUSTOM:CashRegister"
     },
     "showSearch": false
   }

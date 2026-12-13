@@ -1,0 +1,11 @@
+{
+  "cash": {
+    "subtitle": "subtitles.cash",
+    "sounds": [
+      {
+        "name": "haven_mart:cash",
+        "stream": false
+      }
+    ]
+  }
+}

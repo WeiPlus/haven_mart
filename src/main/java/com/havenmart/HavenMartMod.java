@@ -26,6 +26,11 @@ import java.util.Collection;
 import java.util.ArrayList;
 import java.util.AbstractMap;
 
+import com.havenmart.init.HavenMartModTabs;
+import com.havenmart.init.HavenMartModSounds;
+import com.havenmart.init.HavenMartModItems;
+import com.havenmart.init.HavenMartModBlocks;
+
 @Mod("haven_mart")
 public class HavenMartMod {
 	public static final Logger LOGGER = LogManager.getLogger(HavenMartMod.class);
@@ -36,6 +41,12 @@ public class HavenMartMod {
 		// End of user code block mod constructor
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+		HavenMartModSounds.REGISTRY.register(bus);
+		HavenMartModBlocks.REGISTRY.register(bus);
+
+		HavenMartModItems.REGISTRY.register(bus);
+
+		HavenMartModTabs.REGISTRY.register(bus);
 
 		// Start of user code block mod init
 		// End of user code block mod init

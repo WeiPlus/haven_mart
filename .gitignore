@@ -15,3 +15,10 @@ run/
 
 ### Visual Studio ###
 .vs/
+
+.venv/
+*.py
+*.pyc
+site/
+custom_assets/
+models/
