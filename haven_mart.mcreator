@@ -1,0 +1,32 @@
+{
+  "mod_elements": [],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "haven_mart",
+    "modName": "Haven \u0026 Mart",
+    "version": "1.0.0",
+    "description": "A Modern Convenience store Furniture \u0026 Food Mod",
+    "author": "WeiPlus",
+    "websiteURL": "https://github.com/WeiPlus/haven_mart",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "WeiPlus - All Assets Codes , Made With MCreator",
+    "modElementsPackage": "com.havenmart"
+  },
+  "mcreatorVersion": 202400452410
+}

@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="haven_mart"
+version="1.0.0"
+displayName="Haven & Mart"
+displayURL="https://github.com/WeiPlus/haven_mart"
+credits="WeiPlus - All Assets Codes , Made With MCreator"
+authors="WeiPlus"
+description="A Modern Convenience store Furniture & Food Mod"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.haven_mart]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

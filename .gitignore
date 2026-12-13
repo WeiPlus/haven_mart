@@ -1,0 +1,17 @@
+### MCreator ###
+.mcreator/
+mcreator.gradle
+
+### Gradle ###
+.gradle/
+build/
+run/
+
+### InteliJ IDEA ###
+.idea/
+
+### VS Code ###
+.vscode/
+
+### Visual Studio ###
+.vs/
